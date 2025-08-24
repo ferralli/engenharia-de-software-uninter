@@ -1,0 +1,161 @@
+/* Limpando o css*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+}
+
+
+nav a {
+    padding: 40px;
+    border-radius: 10%;
+    color: rgb(255, 255, 255);
+    background-color: rgb(158, 93, 9);
+    text-decoration: none;
+
+}
+
+nav a:hover {
+    background-color: rgb(87, 52, 6);
+}
+
+button {
+     padding: 15px;
+    border-radius: 10%;
+    color: rgb(255, 255, 255);
+    background-color: rgb(158, 93, 9);
+    text-decoration: none;
+}
+
+button:hover {
+    background-color: rgb(87, 52, 6);
+}
+
+a.bnt{
+    padding: 15px;
+    border-radius: 10%;
+    color: rgb(255, 255, 255);
+    background-color: rgb(158, 93, 9);
+    text-decoration: none;
+}
+
+a.bnt:hover {
+    background-color: rgb(87, 52, 6);
+}
+
+main {
+    flex: 1;
+    margin-top:80px;
+    padding: 0 40px;
+    text-align: justify;
+}
+
+footer {
+    margin-top: 10%;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background-color: rgb(158, 93, 9);
+    color: rgb(255, 255, 255);
+    padding: 25px;
+    font-style:oblique;
+}
+
+/*Alinha imagem da página inicial e sobre no centro horizontal e deixa as bordas redondas.*/
+.perfil img{
+    display: block;
+    margin: 0 auto;
+    border-radius: 20%;
+}
+
+.inicial, .formacao {
+    text-align: center;
+}
+
+.formacao{
+    display: block;
+    font-size: 20px;
+}
+
+ul li{
+    list-style: none;
+    padding: 10px;
+}
+
+.academicas{
+    padding: 20px;
+}
+
+.academicas{
+    padding: 20px;
+}
+
+.idiomas{
+        padding: 20px;
+}
+
+.contato{
+    font-size: 20px;
+    text-align: center;
+}
+
+input{
+    width: 450px;
+    height: 40px;
+}
+
+textarea{
+    width:450px;
+    height: 250px;
+}
+
+
+.empresas{
+    margin:0 auto;
+    text-align: center;
+}
+
+.empresas img{
+    display: inline-block;
+    border: 2px solid rgba(158, 93, 9, 0.225);
+    border-radius: 30px;
+    height: 100px;
+    padding: 10px;
+    margin: 10px;
+    
+    
+    
+}
+
+.marcas{
+    text-align: center;
+    font-size: 20px;
+}
+
+
+/* Cria o efeito de aumentar a logo quando o mouse está em cima.*/
+
+
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+.sobre{
+    margin: 0 100px;
+    font-size: 20px;
+}
